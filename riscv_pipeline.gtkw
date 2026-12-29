@@ -1,0 +1,34 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Mon Dec 28 14:25:47 2026
+[*]
+[dumpfile] "C:\Users\jemim\OneDrive\Desktop\Pipelined_RISC_V_Core\riscv_pipeline.vcd"
+[dumpfile_mtime] "Mon Dec 28 14:15:39 2026"
+[dumpfile_size] 13486
+[savefile] "C:\Users\jemim\OneDrive\Desktop\Pipelined_RISC_V_Core\riscv_pipeline.gtkw"
+[timestart] 0
+[size] 1536 793
+[pos] -1 -1
+*-15.328960 21600 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] riscv_pipeline_tb.
+[treeopen] riscv_pipeline_tb.uut.
+[sst_width] 479
+[signals_width] 214
+[sst_expanded] 1
+[sst_vpaned_height] 210
+@28
+riscv_pipeline_tb.uut.clk
+riscv_pipeline_tb.uut.reset
+@22
+riscv_pipeline_tb.uut.pc[31:0]
+@24
+riscv_pipeline_tb.uut.instruction[31:0]
+riscv_pipeline_tb.uut.if_id_instruction[31:0]
+@22
+riscv_pipeline_tb.uut.id_ex_pc[31:0]
+@24
+riscv_pipeline_tb.uut.alu_result[31:0]
+@28
+riscv_pipeline_tb.uut.alu_zero
+[pattern_trace] 1
+[pattern_trace] 0
